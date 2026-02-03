@@ -1,1 +1,2 @@
 学习Ruby
+通过PVE的虚拟机Ubuntu的LXC安装Ruby环境，同时使用该Ubuntu上的VSCode server作为开发环境，学习Ruby
